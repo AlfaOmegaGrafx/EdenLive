@@ -285,10 +285,11 @@ See the [EdenLive deployment guide](https://github.com/ModelTC/LightX2V/blob/mai
 
 ```bibtex
 @misc{edenlive2026,
-  title  = {EdenLive: Real-Time Generative Rendering from Any Visual Reference},
-  author = {Zehuan Huang and Tianxing Xu and Chunli Peng and Cheng Zhang and Zeyi Zheng and Yifei Song and Zekai Gu and Zhipeng Yu and Peng Wang and Yanpei Cao},
-  year   = {2026},
-  url    = {https://vast-eden.ai/?p=edenlive}
+  title   = {EdenLive: Real-Time Generative Rendering from Any Visual Reference},
+  author  = {Zehuan Huang and Tianxing Xu and Chunli Peng and Cheng Zhang and Zeyi Zheng and Yifei Song and Zekai Gu and Zhipeng Yu and Peng Wang and Yanpei Cao},
+  year    = {2026},
+  journal = {arXiv preprint arXiv:2612.11880},
+  url     = {https://vast-eden.ai/?p=edenlive}
 }
 ```
 
